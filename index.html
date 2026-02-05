@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTO MX | Venta y Reparación de Motos de Cross</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/iconoCross.webp">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">MOTO **MX**</div>
+        <nav class="main-nav">
+            <a href="#motos">MOTOS</a>
+            <a href="#servicios">TECHNICAL SERVICE</a>
+            <a href="#repuestos">SPARE PARTS</a>
+            <a href="#contacto">CONTACT</a>
+        </nav>
+        <a href="#servicios">
+        <button class="cta-button nav-cta">APPOINTMENT</button>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    </header>
+
+    <main>
+        <section class="hero-section" id="hero">
+            <video autoplay muted loop id="heroVideo">
+                <source src="video/1001.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>**ADRENALINE** AWAITS YOU</h1>
+                <h2>Sales and Workshop Specialized in **MotoCross**</h2>
+                <div class="hero-cta-group">
+                    <a href="#motos" class="cta-button primary-cta">SEE CATALOG 🏍️</a>
+                    <a href="#servicios" class="cta-button secondary-cta">REQUEST REPAIR</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="motos" class="content-section motos-section">
+            <h2 class="section-title">MOTORCYCLES CATALOG 🏍️</h2>
+            <p>Discover the power of the best brands. New and used.</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="img/KTM450SX-F2024.jpg" alt="Moto de Cross Ejemplo 1">
+                    <h3>KTM 450 SX-F 2024</h3>
+                    <p>The champion, ready for the track.</p>
+                    <a href="#" class="cta-button primary-cta small-cta">SEE DETAILS</a>
+                </div>
+                <div class="product-card">
+                    <img src="img/YAMAHAYZ250.jpg" alt="Moto de Cross Ejemplo 2">
+                    <h3>Yamaha YZ250 (Usada)</h3>
+                    <p>Legendary and affordable 2T power.</p>
+                    <a href="#" class="cta-button primary-cta small-cta">SEE DETAILS</a>
+                </div>
+                </div>
+        </section>
+
+        <section id="servicios" class="content-section services-section">
+            <h2 class="section-title">EXPERT TECHNICAL 🛠️</h2>
+            <p>Accurate diagnosis and certified repair. Schedule your appointment today.</p>
+            <div class="service-content">
+                <div class="service-list">
+                    <h3>Our featured services</h3>
+                    <ul>
+                        <li>Preventive Maintenance MX</li>
+                        <li>Suspension Adjustment (Setting)</li>
+                        <li>Certified Engine Rebuild</li>
+                        <li>Advanced Electrical Diagnostics</li>
+                    </ul>
+                </div>
+                <form class="appointment-form">
+                    <h3>Schedule your Service</h3>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <textarea placeholder="Describe your motorcycle's problem (Make, Model and Year)" rows="4" required></textarea>
+                    <button type="submit" class="cta-button primary-cta">SCHEDULE NOW</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="repuestos" class="content-section parts-section">
+            <h2 class="section-title">SPARE PARTS AND SERVICES ⚙️</h2>
+            <p>Only original, high-performance parts for your machine.</p>
+            <div class="product-grid">
+                <div class="part-card">
+                    <h4>Air Filter K&N</h4>
+                    <p>Improves flow and performance.</p>
+                </div>
+                 <div class="part-card">
+                    <h4>ProTaper Handlebars</h4>
+                    <p>Maximum control and resistance.</p>
+                </div>
+                </div>
+        </section>
+
+        <section id="contacto" class="content-section contact-section">
+            <h2 class="section-title">CONTACT AND LOCATION 📍</h2>
+            <p>Visit us or write to us. We're ready to take your bike to the limit.</p>
+            <div class="contact-info-map">
+                <div class="contact-details">
+                    <h3>Details</h3>
+                    <p><strong>Address:</strong> MIAMI, FL</p>
+                    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>Email:</strong> contacto@motomx.com</p>
+                    <p><strong>Schedule:</strong> Monday - Friday 9:00 - 18:00</p>
+                    <div class="social-links">
+                        </div>
+                </div>
+                <div class="map-placeholder">
+                    
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 MOTO MX. Todos los derechos reservados NexusDevs (Jayson A. Rojas Serrano). Diseñado para la velocidad.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
